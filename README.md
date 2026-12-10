@@ -52,7 +52,7 @@ An end-to-end automated data engineering pipeline that tracks competitor hardwar
 
 &#x20;  ```bash
 
-&#x20;  git clone https://github.com/YOUR\_USERNAME/Market-Intelligence-Pipeline.git
+&#x20;  git clone https://github.com/TejuInLogic/Market-Intelligence-Pipeline.git
 
 &#x20;  cd Market-Intelligence-Pipeline
 
